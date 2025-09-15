@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "player1\\player1.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\player2\\player2.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
